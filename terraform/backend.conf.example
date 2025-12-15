@@ -1,0 +1,9 @@
+# Terraform Backend Configuration Example
+# Copy this file to backend.conf and update with your values
+# Usage: terraform init -backend-config=backend.conf
+
+bucket         = "your-terraform-state-bucket"
+key            = "aws-api-infrastructure/terraform.tfstate"
+region         = "us-east-1"
+dynamodb_table = "terraform-state-lock"
+encrypt        = true

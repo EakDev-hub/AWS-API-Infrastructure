@@ -1,0 +1,28 @@
+# AWS API Infrastructure - Example Variables
+# Copy this file to terraform.tfvars and update with your values
+
+aws_region   = "us-east-1"
+project_name = "aws-api-infrastructure"
+environment  = "dev"
+
+# VPC Configuration
+vpc_cidr = "10.0.0.0/16"
+
+# EC2 Configuration
+instance_type        = "t3.medium"
+asg_min_size        = 2
+asg_max_size        = 10
+asg_desired_capacity = 2
+
+# RDS Configuration
+db_instance_class     = "db.t3.micro"
+db_allocated_storage  = 20
+db_name              = "apidb"
+db_username          = "dbadmin"
+
+# Additional Tags
+tags = {
+  Owner       = "DevOps Team"
+  CostCenter  = "Engineering"
+  Application = "API Service"
+}
